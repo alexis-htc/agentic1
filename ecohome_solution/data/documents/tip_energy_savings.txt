@@ -1,0 +1,25 @@
+Energy Savings Tips for Smart Homes
+
+1. Time-of-Use Optimization
+Schedule energy-intensive appliances like dishwashers, washing machines, and dryers to run during off-peak hours (typically 9 PM to 7 AM). Off-peak electricity rates can be 30-50% lower than peak rates, resulting in significant monthly savings.
+
+2. Solar Self-Consumption
+Maximize the use of your own solar generation by running appliances during peak solar hours (10 AM - 3 PM on sunny days). Every kilowatt-hour you consume directly from your panels avoids both grid electricity costs and feed-in losses.
+
+3. EV Charging Strategy
+Charge your electric vehicle during off-peak hours or when solar generation exceeds household consumption. Smart charging can reduce EV energy costs by up to 60%. Consider pre-conditioning your EV while still plugged in to avoid using battery power for cabin heating/cooling.
+
+4. Phantom Load Reduction
+Unplug devices or use smart power strips to eliminate standby power consumption. The average home loses 5-10% of its energy budget to phantom loads from devices in standby mode including TVs, gaming consoles, and chargers.
+
+5. LED Lighting Transition
+Replace incandescent and CFL bulbs with LED alternatives. LEDs use 75% less energy and last 25 times longer. Smart LED bulbs can be automated to dim or turn off based on occupancy and natural light levels.
+
+6. Water Heating Optimization
+Set your water heater to 120F (49C) instead of the default 140F. Each 10-degree reduction saves 3-5% on water heating costs. Consider scheduling water heating during off-peak hours or solar peak times.
+
+7. Insulation and Air Sealing
+Proper insulation and air sealing can reduce heating and cooling costs by 15-30%. Focus on attic insulation, window sealing, and door weatherstripping. Use thermal curtains during extreme temperatures.
+
+8. Smart Thermostat Programming
+Program your thermostat to reduce heating/cooling when you're away or sleeping. A 7-10 degree setback for 8 hours per day can save up to 10% annually on heating and cooling bills.

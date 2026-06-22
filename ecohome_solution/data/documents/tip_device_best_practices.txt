@@ -1,0 +1,44 @@
+Device Best Practices for Energy Efficiency
+
+Electric Vehicle (EV) Charging
+- Charge during off-peak hours (typically 11 PM - 6 AM) for lowest rates
+- Use Level 2 (240V) charging at home for optimal efficiency vs Level 1
+- Pre-condition your EV cabin while plugged in before departing
+- Set charging limit to 80% for daily use to preserve battery health
+- Schedule charging to coincide with excess solar generation on sunny days
+- Average EV charging cost: $0.04-0.06/mile at off-peak rates vs $0.10-0.15/mile at peak
+
+HVAC System Management
+- Set cooling to 78F when home, 85F when away in summer
+- Set heating to 68F when home, 60F when away in winter
+- Change air filters every 1-3 months for optimal airflow
+- Use ceiling fans to supplement AC (allows 4F higher thermostat setting)
+- Schedule heavy cooling before peak pricing periods using thermal mass
+- Clean outdoor condenser coils annually for 5-15% efficiency improvement
+
+Pool Pump Optimization
+- Run pool pump during off-peak hours or peak solar generation times
+- Reduce runtime from 12 to 8 hours in moderate weather without affecting water quality
+- Variable-speed pumps use up to 80% less energy than single-speed models
+- Schedule filtration cycles to align with solar production windows
+
+Dishwasher and Laundry
+- Run full loads only to maximize efficiency per item
+- Use cold water for laundry (saves 90% of washing machine energy use)
+- Air dry dishes instead of using heat dry cycle (saves 15-50% per load)
+- Schedule cycles during off-peak hours or solar peak for maximum savings
+- Modern Energy Star dishwashers use less water than hand washing
+
+Refrigeration
+- Set refrigerator to 37F and freezer to 0F
+- Keep coils clean and ensure door seals are tight
+- Allow hot food to cool before placing in refrigerator
+- Keep refrigerator 3/4 full for optimal thermal efficiency
+- Older refrigerators (10+ years) may cost $100-200 more per year than newer models
+
+Smart Home Automation
+- Use occupancy sensors to automatically turn off lights in unoccupied rooms
+- Automate blinds/shades to reduce solar heat gain in summer
+- Set up geofencing to adjust HVAC before arrival/departure
+- Use smart plugs to schedule and monitor device power consumption
+- Create automation routines that align device usage with solar generation peaks

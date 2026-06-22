@@ -1,0 +1,59 @@
+Electric Vehicle Charging Optimization Guide
+
+Understanding EV Charging Levels
+- Level 1 (120V, 12A): 3-5 miles of range per hour; suitable for PHEVs or light daily use
+- Level 2 (240V, 32-48A): 25-40 miles per hour; ideal for overnight home charging
+- Level 3 DC Fast Charging: 200+ miles per hour; for road trips, not daily use
+- Level 2 is 85-90% efficient; Level 1 is only 80-85% efficient
+- Higher amperage Level 2 (48A vs 32A) charges faster without efficiency penalty
+
+Cost Optimization Strategies
+- Off-peak charging (11 PM - 6 AM) saves 40-60% vs peak rates
+- Solar-aligned charging (10 AM - 3 PM) can achieve $0/kWh effective cost
+- Average US electricity cost: $0.16/kWh overall; $0.08-0.12 off-peak; $0.25-0.45 peak
+- Full EV charge (60 kWh battery): $5-7 off-peak vs $15-27 at peak rates
+- Annual savings of $500-1,200 from smart charging vs unmanaged charging
+
+Smart Charging Schedules
+Scenario 1 - Work-from-home with solar:
+  Charge 10 AM - 3 PM using excess solar generation
+  Typical free or near-free charging from your own panels
+
+Scenario 2 - Commuter without solar:
+  Set departure time in EV or EVSE
+  Charge starts at off-peak rate transition (often 9 PM or 11 PM)
+  Completes by morning departure time
+
+Scenario 3 - Commuter with solar + battery:
+  Battery stores solar during day while car is away
+  EV charges from battery + grid off-peak overnight
+  Net cost approaches solar-only rates
+
+Battery Health Considerations
+- Daily charging to 80% extends battery life significantly vs 100%
+- Only charge to 100% before long trips
+- Avoid frequent fast charging (once/week DC fast is acceptable)
+- Pre-condition cabin while plugged in (avoids using battery for heating/cooling)
+- Keep battery between 20-80% for optimal longevity
+- Cold weather: pre-heat battery while plugged in for better efficiency
+
+Seasonal Adjustments
+Winter:
+- EV range decreases 20-40% in cold weather
+- Pre-condition cabin and battery while plugged in
+- May need to charge more frequently
+- Heat pump equipped EVs lose less range than resistive heating models
+
+Summer:
+- Peak solar availability aligns with charging opportunity
+- Pre-cool cabin while plugged in before departure
+- Battery performs best at moderate temperatures (60-80F)
+- Park in shade when possible to reduce cabin cooling energy
+
+Integration with Home Energy System
+- Set maximum charging rate to avoid exceeding panel/service capacity
+- Coordinate with other high-draw appliances (HVAC, dryer, oven)
+- Use load management to automatically reduce charging during peak household demand
+- V2H capable EVs can power home during outages (60-100 kWh available)
+- Smart chargers communicate with utility for demand response participation
+- Consider dedicated circuit and meter for EV to access separate EV rate plans
