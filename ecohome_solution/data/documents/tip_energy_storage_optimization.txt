@@ -1,0 +1,51 @@
+Energy Storage Optimization for Residential Systems
+
+Battery Sizing and Capacity Planning
+- Typical home uses 25-35 kWh per day; a 10-15 kWh battery covers evening peak usage
+- Size battery to capture daily excess solar production (check monthly surplus data)
+- Consider two batteries for full overnight coverage or whole-home backup
+- Account for 5-10% round-trip losses in lithium-ion systems
+- Oversizing slightly (20%) accommodates degradation over system lifetime
+
+Charge and Discharge Strategies
+- Solar Priority: Charge battery from solar first, grid only as backup
+- Time-of-Use Arbitrage: Charge during off-peak ($0.08-0.12/kWh), discharge during peak ($0.25-0.45/kWh)
+- Self-Consumption Maximum: Never export to grid; store all excess for later use
+- Grid Services: Reserve 20-30% capacity for demand response participation
+- Backup Reserve: Maintain 20% minimum charge for outage protection
+
+Optimal Scheduling Patterns
+Morning (6-10 AM): Battery supports morning load while solar ramps up
+Midday (10 AM-3 PM): Solar charges battery + powers home simultaneously
+Late Afternoon (3-7 PM): Battery discharges to avoid peak pricing period
+Evening (7-11 PM): Battery continues to power home through evening peak
+Overnight (11 PM-6 AM): Charge from grid at off-peak rates if solar was insufficient
+
+Thermal Energy Storage
+- Ice storage systems shift cooling load to off-peak hours
+- Phase-change materials in building envelope smooth temperature swings
+- Hot water tanks as thermal batteries: heat during off-peak/solar, use throughout day
+- Concrete floors and masonry walls store heat/cool through thermal mass
+- Pre-cooling/heating leverages existing thermal mass without extra equipment
+
+Battery Health and Longevity
+- Avoid cycling below 10% or above 95% state of charge regularly
+- Keep batteries in temperature-controlled environments (60-80F optimal)
+- Moderate charge/discharge rates extend lifespan vs aggressive cycling
+- Most lithium batteries warranty 70-80% capacity at 10 years
+- Monitor cycle count and degradation rate annually
+
+Cost-Benefit Analysis
+- Average installed cost: $800-1,200 per kWh of storage capacity
+- Payback period: 5-10 years depending on rate structure and solar pairing
+- Annual savings from time-of-use arbitrage: $400-1,200 for 10 kWh system
+- Demand response credits: $200-600 annually
+- Backup power value: avoided generator costs and food spoilage during outages
+- Federal tax credit (30% ITC) significantly improves ROI when paired with solar
+
+Integration with Smart Home Systems
+- Connect battery management to smart home hub for automated optimization
+- Weather-aware charging: charge fully before predicted cloudy/storm periods
+- Price-aware discharge: automatically respond to dynamic pricing signals
+- Load-priority management: critical loads (fridge, medical) always powered first
+- Coordinate with EV charging: avoid simultaneous high-draw from battery and EV charger

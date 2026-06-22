@@ -1,0 +1,50 @@
+Renewable Energy Integration Guide for Homeowners
+
+Solar Panel System Optimization
+- South-facing panels (in Northern Hemisphere) maximize annual production
+- Optimal tilt angle equals your latitude for year-round performance
+- Keep panels clean; dirt reduces output by 5-25%
+- Monitor individual panel performance to detect degradation or shading issues
+- Typical residential systems (5-10 kW) produce 6,000-12,000 kWh annually
+
+Understanding Solar Generation Patterns
+- Peak generation occurs 10 AM to 3 PM on clear days
+- Summer produces 40-60% more than winter in most temperate climates
+- Cloud cover reduces output by 25-90% depending on thickness
+- Partial shading on one panel can reduce entire string output by 30-80%
+- Inverter clipping occurs when panel output exceeds inverter capacity on ideal days
+
+Battery Storage Integration
+- Lithium-ion batteries (Tesla Powerwall, Enphase IQ) provide 10-15 kWh storage
+- Store excess solar during the day for evening/night use
+- Batteries provide backup power during grid outages
+- Time-of-use arbitrage: charge during off-peak, discharge during peak pricing
+- Battery degradation is typically 2-3% per year; expect 80% capacity at year 10
+
+Net Metering and Feed-in Tariffs
+- Net metering credits excess solar sent to grid at retail rate
+- Feed-in tariffs may offer premium rates for renewable generation
+- Self-consumption is usually more valuable than grid export
+- Track your export vs import ratio to optimize system sizing
+- Some utilities offer time-of-export programs with higher daytime credits
+
+Grid-Tied vs Off-Grid Considerations
+- Grid-tied systems are simpler and more cost-effective for most homes
+- Hybrid systems (grid-tied with battery backup) offer resilience
+- Off-grid requires significant battery capacity and backup generation
+- Virtual power plant programs allow your battery to support the grid for credits
+- Grid services participation can generate $200-800 annually per battery
+
+Wind Energy for Residential
+- Small wind turbines (1-10 kW) complement solar in windy areas
+- Wind often generates more in winter when solar is weakest
+- Minimum average wind speed of 10 mph needed for economic viability
+- Check local zoning for height restrictions before installing
+- Hybrid solar-wind systems provide more consistent year-round generation
+
+Electric Vehicle as Storage (V2H/V2G)
+- Vehicle-to-Home (V2H) uses EV battery as home backup during outages
+- Vehicle-to-Grid (V2G) allows selling stored energy back during peak demand
+- Typical EV batteries (60-100 kWh) can power a home for 2-4 days
+- Only certain EV models and chargers support bidirectional power flow
+- V2G participation can offset $50-150/month in energy costs

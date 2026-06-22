@@ -1,0 +1,47 @@
+Seasonal Energy Management Strategies
+
+Spring (March - May)
+- Transition HVAC from heating to cooling mode; service system before summer demand
+- Open windows for natural ventilation on mild days instead of running HVAC
+- Clean solar panels after winter (pollen, dust accumulation reduces output)
+- Adjust irrigation schedules as daylight and temperatures increase
+- Check weatherstripping and caulking that may have deteriorated over winter
+- Schedule energy audit to identify improvements before peak cooling season
+- Plant deciduous trees on south/west sides for future summer shading
+
+Summer (June - August)
+- Peak solar generation season: maximize self-consumption and battery storage
+- Use ceiling fans to allow 4F higher thermostat setting (78F vs 74F)
+- Close blinds on south and west windows during afternoon to reduce cooling load
+- Grill outdoors to avoid adding heat to the home from oven use
+- Run pool pump during solar peak hours for free filtration
+- Pre-cool home during off-peak morning hours before afternoon peak pricing
+- Schedule EV charging overnight or during midday solar surplus
+- Consider whole-house fan for evening cooling when outdoor temps drop
+
+Fall (September - November)
+- Reduce pool pump runtime as water temperature drops
+- Seal air leaks before heating season (weatherstripping, caulking, door sweeps)
+- Schedule furnace maintenance and filter replacement
+- Reverse ceiling fan direction to push warm air down (clockwise rotation)
+- Take advantage of moderate temperatures to minimize HVAC use entirely
+- Inspect attic insulation before winter; add if below R-38
+- Program thermostat for earlier sunset and later sunrise schedules
+- Clean gutters and ensure proper drainage (ice dams waste heating energy)
+
+Winter (December - February)
+- Lower thermostat to 68F when home, 60F when away or sleeping
+- Use space heaters selectively in occupied rooms vs heating entire home
+- Maximize solar gain: open south-facing blinds during sunny days
+- Shift electricity use to off-peak hours (heating often uses peak gas/electricity)
+- Check for drafts around windows, doors, and electrical outlets
+- Use humidifier to maintain comfort at lower thermostat settings
+- Insulate hot water pipes to reduce standby heat loss
+- Monitor solar panel output; clear snow accumulation promptly for continued generation
+
+Year-Round Tips
+- Monitor energy consumption monthly and compare year-over-year
+- Take advantage of utility rebate programs (often seasonal promotions)
+- Update automation schedules quarterly to match seasonal sun positions
+- Battery charge/discharge strategies should adapt to seasonal pricing patterns
+- Review and optimize energy plan annually; switch providers if better rates available
